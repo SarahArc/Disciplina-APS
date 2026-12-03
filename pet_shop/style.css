@@ -1,0 +1,84 @@
+ * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 360px;
+    padding: 32px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #222222;
+    background-color: #f7f7f7;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #888888;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #555555;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #3f3f3f;
+}
+
+#mensagem {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+}

@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+section {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 680px;
+    padding: 32px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 16px;
+}
+
+label,
+form p {
+    display: block;
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #222222;
+    background-color: #f7f7f7;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+select:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #888888;
+}
+
+select {
+    padding: 10px 4px;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 520px;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 6px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    color: #444444;
+}
+
+th {
+    background-color: #f7f7f7;
+}
+
+td.preco {
+    text-align: right;
+}
+
+form p.total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    margin-bottom: 16px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #555555;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #3f3f3f;
+}
+
+form p#mensagem {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+}
+
+@media (max-width: 500px) {
+    section {
+        padding: 16px;
+    }
+}

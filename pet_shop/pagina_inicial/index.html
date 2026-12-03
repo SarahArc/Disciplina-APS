@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pg_inicial.css">
+    <title>PetShop - Banho e Tosa</title>
+</head>
+<body>
+    <section>
+        <h1>Pet Shop - Banho e Tosa</h1>
+        <form id="formAtendimento">
+            <div>
+                <label for="tutor">Tutor:</label>
+                <input type="text" id="tutor" name="tutor"/>
+            </div>
+            <div>
+                <label for="phone">Telefone:</label>
+                <input type="tel" id="phone" name="phone"/>
+            </div>
+
+            <p>Animais:</p>
+            <div class="tabela">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Porte</th>
+                            <th>Serviço</th>
+                            <th>Preço</th>
+                        </tr>
+                    </thead>
+                    <tbody id="animais"></tbody>
+                </table>
+            </div>
+
+            <p class="total">Total: <span id="total">R$ 0.00</span></p>
+            <input type="submit" value="Registrar"/>
+            <p id="mensagem"></p>
+        </form>
+    </section>
+
+    <script src="../classesJS/atendente.js"></script>
+    <script src="../classesJS/animal.js"></script>
+    <script src="../classesJS/tutor.js"></script>
+    <script src="../classesJS/servico.js"></script>
+    <script src="../classesJS/itemAtendimento.js"></script>
+    <script src="../classesJS/atendimento.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

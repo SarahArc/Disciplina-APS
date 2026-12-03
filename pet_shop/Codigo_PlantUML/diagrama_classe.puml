@@ -1,0 +1,54 @@
+@startuml Pet Shop
+title Diagrama de Classes - Pet Shop Banho e Tosa
+
+class Atendente {
+  - nome: String
+  - login: String
+  - senha: String
+  + fazerLogin(login: String, senha: String): boolean
+  + cadastrarTutor(nome: String, telefone: String): Tutor
+}
+
+class Tutor {
+  - nome: String
+  - telefone: String
+  + adicionarAnimal(nome: String, porte: String): Animal
+  + {static} buscarPorTelefone(telefone: String): Tutor
+}
+
+class Animal {
+  - nome: String
+  - porte: String
+  + obterPorte(): String
+}
+
+class Atendimento {
+  - data: Date
+  - valorTotal: double
+  + novoAtendimento(telefone: String): Tutor
+  + adicionarServico(animal: Animal, servico: Servico): ItemAtendimento
+  + calcularValorTotal(): double
+  + calcularDesconto(subtotal: double): double
+  + registrar(): String
+}
+
+class ItemAtendimento {
+  - preco: double
+  + calcularPreco(): double
+}
+
+class Servico {
+  - tipo: String
+  - precoPequeno: double
+  - precoMedio: double
+  - precoGrande: double
+  + obterPreco(porte: String): double
+}
+
+Atendente "1" -- "0..*" Atendimento : registra >
+Atendimento "0..*" -- "1" Tutor : pertence a >
+Tutor "1" o-- "1..*" Animal : possui >
+Atendimento "1" *-- "1..*" ItemAtendimento : contém >
+ItemAtendimento "0..*" -- "1" Animal : para >
+ItemAtendimento "0..*" -- "1" Servico : usa >
+@enduml
